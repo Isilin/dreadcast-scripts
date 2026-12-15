@@ -1037,5 +1037,43 @@
       "ui"
     ],
     "experimental": false
+  },
+  {
+    "id": "aitlMemoire",
+    "name": "AITL Mémoire",
+    "description": "Version plus moderne de l'AITL, disposant d'un mode sombre, d'un redimensionnement des images automatique, de possibilités d'extraction de données mais aussi d'une prévisualisation de votre future annonce.",
+    "authors": "Mnémosyne",
+    "icon": "https://i.imgur.com/hRj3l0h.jpeg",
+    "url": "https://update.greasyfork.org/scripts/599425/%5BDC%5D%20AITL%20M%C3%A9moire.user.js?version=1956543",
+    "doc": "https://www.dreadcast.net/Forum/2-166180-script-aitl-memoire?1",
+    "rp": "",
+    "contact": "Mnémosyne",
+    "settings": false,
+    "section": [
+      "game"
+    ],
+    "category": [
+      "ui"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "themeHorny",
+    "name": "Thème Horny",
+    "description": "Customisation des couleurs de l'interface de DC.",
+    "authors": "Mnémosyne",
+    "icon": "https://i.imgur.com/hRj3l0h.jpeg",
+    "url": "https://update.greasyfork.org/scripts/587770/%5BDC%5D%20Th%C3%A8me%20Horny.user.js?version=2020487",
+    "doc": "https://www.dreadcast.net/Forum/2-165859-script-theme-horny?1",
+    "rp": "",
+    "contact": "Mnémosyne",
+    "settings": false,
+    "section": [
+      "game"
+    ],
+    "category": [
+      "ui"
+    ],
+    "experimental": false
   }
 ]
