@@ -107,7 +107,7 @@ rouge.
 3. Éteindre : il disparaît aussitôt.
 
 Contrôle chiffré : filtres sur « Tous », la colonne `#` numérote à partir de 0.
-Dernière ligne à **51** mode éteint, **53** mode allumé.
+Dernière ligne à **53** mode éteint, **55** mode allumé.
 
 Laisser le mode éteint avant de sauvegarder : sauvegarder avec le mode allumé
 rend les scripts expérimentaux réellement chargeables.
@@ -203,6 +203,39 @@ de plugins en double. Un userscript installé séparément peut avoir un context
 différent selon le gestionnaire ; vérifier ce cas séparément avant de conclure.
 Après la recette, supprimer uniquement l'entrée et le fichier temporaires,
 recharger et rétablir la configuration exportée. Ne pas les publier.
+
+### AITL Mémoire et Thème Horny : recette d'intégration
+
+Deux scripts externes de Mnémosyne, en section `game`, catégorie `ui` :
+**AITL Mémoire** 1.3.2 (`1956543`) et **Thème Horny** 1.13.0 (`2020487`).
+Leurs anomalies doivent être signalées à leur autrice et non corrigées dans
+ce dépôt.
+
+**Préparation.** Comme pour Pyrope : DCSM local construit avec
+`DCSM_LOCAL_DDK` **et** `DCSM_LOCAL_LIST`, installations autonomes de ces deux
+scripts désactivées, catalogue actualisé.
+
+| Action                                                    | Résultat à vérifier                                                                                                                            |
+| --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Activer **AITL Mémoire** seul, sauvegarder, ouvrir l'AITL | Mode sombre, images redimensionnées, prévisualisation de l'annonce ; l'extraction de données copie dans le presse-papiers (`GM_setClipboard`). |
+| Activer **Thème Horny** seul, sauvegarder, recharger      | Couleurs appliquées dès le chargement, fenêtre de réglages fonctionnelle, réglages conservés au rechargement, avatars communautaires affichés. |
+| Activer les deux ensemble                                 | Aucune erreur en console, l'AITL reste lisible sous le thème.                                                                                  |
+| Activer **AITL Mémoire** et **AITL - Du premier coup !**  | Les deux prévisualisent l'annonce : relever les doublons ou conflits, pour décider s'il faut prévenir les joueurs.                             |
+| Désactiver chacun, sauvegarder, recharger                 | L'AITL et l'interface reviennent à leur apparence d'origine.                                                                                   |
+
+**Points de vigilance.**
+
+- Thème Horny est déclaré `@run-at document-start`, alors que le DCSM le
+  charge après le chargement de la page. Le script attend `DOMContentLoaded`
+  seulement si le document est encore en chargement : un léger flash de
+  l'apparence native est attendu, pas une erreur.
+- Thème Horny lit son CSS sur la branche `main` de
+  `raw.githubusercontent.com/lauryn-alt/TEST-HORNY`, donc hors de l'épinglage :
+  l'apparence peut changer sans nouvelle révision Greasy Fork. Il s'agit de
+  CSS et d'images, pas de code.
+- Thème Horny lit aussi une table Supabase publique (avatars communautaires),
+  en `GET` uniquement, avec une clé publiable et une requête fixe : aucune
+  donnée du joueur n'est transmise.
 
 ### Retrait de Pimp My Pion
 

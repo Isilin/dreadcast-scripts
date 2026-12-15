@@ -1056,5 +1056,24 @@
       "ui"
     ],
     "experimental": false
+  },
+  {
+    "id": "themeHorny",
+    "name": "Thème Horny",
+    "description": "Customisation des couleurs de l'interface de DC.",
+    "authors": "Mnémosyne",
+    "icon": "https://i.imgur.com/hRj3l0h.jpeg",
+    "url": "https://update.greasyfork.org/scripts/587770/%5BDC%5D%20Th%C3%A8me%20Horny.user.js?version=2020487",
+    "doc": "https://www.dreadcast.net/Forum/2-165859-script-theme-horny?1",
+    "rp": "",
+    "contact": "Mnémosyne",
+    "settings": false,
+    "section": [
+      "game"
+    ],
+    "category": [
+      "ui"
+    ],
+    "experimental": false
   }
 ]
