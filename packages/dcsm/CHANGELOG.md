@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.10.0](https://github.com/Isilin/dreadcast-scripts/compare/dcsm-v1.9.0...dcsm-v1.10.0) (2026-12-18)
+
+
+### Features
+
+* **catalogue:** ajoute AITL Mémoire ([5972c8a](https://github.com/Isilin/dreadcast-scripts/commit/5972c8a4bb799119cf1597b16c44578024a70f7b))
+* **catalogue:** ajoute AITL Mémoire et Thème Horny ([adda17b](https://github.com/Isilin/dreadcast-scripts/commit/adda17bc74fc278d88613243f55babf71aecbeb5))
+* **catalogue:** ajoute Pyrope ([ca52df7](https://github.com/Isilin/dreadcast-scripts/commit/ca52df7e9b512b9685dc88ad8e167269acc1011d))
+* **catalogue:** ajoute Pyrope ([166fb61](https://github.com/Isilin/dreadcast-scripts/commit/166fb615c95839ae7a432e06040db238616714c3))
+* **catalogue:** ajoute Thème Horny ([3c7738f](https://github.com/Isilin/dreadcast-scripts/commit/3c7738f0a550f04759449ac2475b248c25b302c1))
+
 ## [1.9.0](https://github.com/Isilin/dreadcast-scripts/compare/dcsm-v1.8.0...dcsm-v1.9.0) (2026-11-10)
 
 
