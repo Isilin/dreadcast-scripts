@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Dreadcast Script Manager
 // @namespace    Dreadcast
-// @version      1.9.0
+// @version      1.10.0
 // @author       Pelagia/Isilin
 // @description  Centralize all dreadcast scripts in one single source, integrated to the game.
 // @license      https://github.com/Isilin/dreadcast-scripts?tab=GPL-3.0-1-ov-file
@@ -37,12 +37,14 @@
 	var __getProtoOf = Object.getPrototypeOf;
 	var __hasOwnProp = Object.prototype.hasOwnProperty;
 	var __copyProps = (to, from, except, desc) => {
-		if (from && typeof from === "object" || typeof from === "function") for (var keys = __getOwnPropNames(from), i = 0, n = keys.length, key; i < n; i++) {
-			key = keys[i];
-			if (!__hasOwnProp.call(to, key) && key !== except) __defProp(to, key, {
-				get: ((k) => from[k]).bind(null, key),
-				enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable
-			});
+		if (from && typeof from === "object" || typeof from === "function") {
+			for (let key of __getOwnPropNames(from)) if (!__hasOwnProp.call(to, key) && key !== except) {
+				desc = __getOwnPropDesc(from, key);
+				__defProp(to, key, {
+					get: desc && desc.get && !desc.configurable ? desc.get : () => from[key],
+					enumerable: !desc || desc.enumerable
+				});
+			}
 		}
 		return to;
 	};
@@ -163,7 +165,7 @@
 			"description": "Il ajoute de nombreuses fonctionnalités pour le chat et des options de customisation.",
 			"authors": "Valion, Odul, Ladoria, Pelagia",
 			"icon": "",
-			"url": "https://update.greasyfork.org/scripts/21359/Dreadcast%20Chat%20Enhancer.user.js?version=1979085",
+			"url": "https://update.greasyfork.org/scripts/21359/Dreadcast%20Chat%20Enhancer.user.js?version=2036738",
 			"doc": "https://www.dreadcast.net/Forum/2-67353-script-dc-chat-enhancer?5",
 			"rp": "",
 			"contact": "Odul, Pelagia",
@@ -305,6 +307,21 @@
 			"settings": false,
 			"section": ["game"],
 			"category": ["ui"],
+			"experimental": false
+		},
+		{
+			"id": "pyrope",
+			"name": "Pyrope",
+			"description": "Personnalise le deck et ajoute des commandes et des plugins.",
+			"authors": "Ezio",
+			"icon": "https://i.imgur.com/KMwsoeW.png",
+			"url": "https://update.greasyfork.org/scripts/601766/Pyrope%20%E2%80%94%20Framework%20de%20decking%20pour%20DreadCast.user.js?version=2034485",
+			"doc": "https://www.dreadcast.net/Forum/2-165456-script-pyrope--customiseur-de-deck-couleur-presse-papier-et-plus-encore-?1",
+			"rp": "",
+			"contact": "Ezio",
+			"settings": false,
+			"section": ["game"],
+			"category": ["ui", "mech"],
 			"experimental": false
 		},
 		{
@@ -523,7 +540,7 @@
 			"description": "Pour personnaliser entièrement sa feuille RP avec silhouette et plus. Réunit les scripts SkinSilhouette et ShowSilhouette.",
 			"authors": "Isilin/Pelagia",
 			"icon": "",
-			"url": "https://update.greasyfork.org/scripts/524423/Silhouette%2B.user.js?version=1942193",
+			"url": "https://update.greasyfork.org/scripts/524423/Silhouette%2B.user.js?version=1993142",
 			"doc": "https://www.dreadcast.net/Forum/2-150257-script-silhouette",
 			"rp": "",
 			"contact": "Pelagia",
@@ -842,6 +859,36 @@
 			"doc": "https://www.dreadcast.net/Forum/2-165285-script-grand-visuels",
 			"rp": "",
 			"contact": "",
+			"settings": false,
+			"section": ["game"],
+			"category": ["ui"],
+			"experimental": false
+		},
+		{
+			"id": "aitlMemoire",
+			"name": "AITL Mémoire",
+			"description": "Version plus moderne de l'AITL, disposant d'un mode sombre, d'un redimensionnement des images automatique, de possibilités d'extraction de données mais aussi d'une prévisualisation de votre future annonce.",
+			"authors": "Mnémosyne",
+			"icon": "https://i.imgur.com/hRj3l0h.jpeg",
+			"url": "https://update.greasyfork.org/scripts/599425/%5BDC%5D%20AITL%20M%C3%A9moire.user.js?version=1956543",
+			"doc": "https://www.dreadcast.net/Forum/2-166180-script-aitl-memoire?1",
+			"rp": "",
+			"contact": "Mnémosyne",
+			"settings": false,
+			"section": ["game"],
+			"category": ["ui"],
+			"experimental": false
+		},
+		{
+			"id": "themeHorny",
+			"name": "Thème Horny",
+			"description": "Customisation des couleurs de l'interface de DC.",
+			"authors": "Mnémosyne",
+			"icon": "https://i.imgur.com/hRj3l0h.jpeg",
+			"url": "https://update.greasyfork.org/scripts/587770/%5BDC%5D%20Th%C3%A8me%20Horny.user.js?version=2020487",
+			"doc": "https://www.dreadcast.net/Forum/2-165859-script-theme-horny?1",
+			"rp": "",
+			"contact": "Mnémosyne",
 			"settings": false,
 			"section": ["game"],
 			"category": ["ui"],
